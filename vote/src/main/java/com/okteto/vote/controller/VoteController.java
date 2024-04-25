@@ -104,8 +104,8 @@ public class VoteController {
     }
 
     public static class Vote {
-        private String optionA = "Burritos";
-        private String optionB = "Tacos";
+        private String optionA = "Pizza";
+        private String optionB = "Pasta";
         private String hostname = "unknown";
         private String vote;
 
